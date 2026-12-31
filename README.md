@@ -1,21 +1,46 @@
-<h1>Hi 👋, I'm Pawan</h1>
-<p>Passionate Developer and DSA enthusiast </p>
-<h2>🚀 Languages and Tools I Use</h2>
-<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="42" height="42" /></a></p>
-<h2>⚡️ Where to find me</h2>
-<p><a target="_blank" href="https://www.linkedin.com/in/pawan-pandey-ab4546231/" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
-<a target="_blank" href="https://www.instagram.com/_pawwan_" style="display: inline-block;"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram" /></a></p>
-<h2>📊 GitHub Stats</h2>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=Pawan-Pandey1&show_icons=true&locale=en" alt="Pawan-Pandey1" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=Pawan-Pandey1&show_icons=true&locale=en&layout=compact" alt="Pawan-Pandey1" /></p>
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Pawan-Pandey1" alt="Pawan-Pandey1" /></a></p>
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=200&section=header&text=Hi%2C%20I%27m%20Pawan&fontSize=48&fontColor=ffffff&fontAlignY=38" alt="Hi, I'm Pawan" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Passionate+Developer;DSA+Enthusiast;Java+%7C+Spring+%7C+MySQL" alt="Passionate Developer and DSA Enthusiast" />
+
+<br /><br />
+
+<a href="https://www.linkedin.com/in/pawan-pandey-ab4546231/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/_pawwan_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+</div>
+
+## 👨‍💻 About Me
+
+- ☕ I build with **Java**, **Spring** and **MySQL**
+- 🧩 I enjoy solving **Data Structures & Algorithms** problems
+- 🌐 I also work with **JavaScript**, **HTML**, **CSS**, **Python** and **C++**
+- 🤝 The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/pawan-pandey-ab4546231/)
+
+## 🚀 Tech Stack
+
+<div align="center">
+
+| Languages | Frontend | Backend & Database | Tools |
+| :---: | :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=java,cpp,python,js" alt="Java, C++, Python, JavaScript" /> | <img src="https://skillicons.dev/icons?i=html,css" alt="HTML, CSS" /> | <img src="https://skillicons.dev/icons?i=spring,mysql" alt="Spring, MySQL" /> | <img src="https://skillicons.dev/icons?i=git,postman" alt="Git, Postman" /> |
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pawan-Pandey1&theme=tokyonight" alt="Profile details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pawan-Pandey1&theme=tokyonight" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pawan-Pandey1&theme=tokyonight" alt="Top languages by repository" />
+
+<img src="https://streak-stats.demolab.com?user=Pawan-Pandey1&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pawan-Pandey1&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=100&section=footer" alt="" />
